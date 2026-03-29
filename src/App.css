@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+}
+
+
+.searchForm {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  border-radius: 8px;
+  justify-content: space-between;
+}
+
+.searchForm input {
+  width: 95%;
+  outline: none;
+  border: none;
+}
+
+.profileArchive {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  gap: 20px;
+  background-color: #F2F4F5;
+  padding: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.profilePic {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 1px;
+  border-style: solid;
+  border-color: #e6e6e6;
+}
+
+.profileCard {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.profileCard h3 {
+  font-size: 14px;
+  margin: 0px;
+}
+
+.profileCard p {
+  font-size: 14px;
+  color: #C1C1C3;
+  margin: 5px 0px 0px 0px;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile__content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.timeing {
+  text-align: center;
+}
+
+.favImg {
+  width: 24px;
+}
